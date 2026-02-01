@@ -6,8 +6,8 @@ export default defineConfig({
 
   base: '/docs/',
   
-  title: "My Awesome Project",
-  description: "A VitePress Site",
+  title: "NotificationCat VR",
+  description: "Online Manual for NotificationCat VR",
   themeConfig: {
     nav: [
       { text: 'Home', link: '/' },
@@ -16,8 +16,7 @@ export default defineConfig({
   },
   markdown: {
     config: (md) => {
-      // 这里的 md 是 markdown-it 的实例
-      md.set({ breaks: true }) // 允许单个换行符渲染为 <br>
+      md.set({ breaks: true })
     }
   }
 })
